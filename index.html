@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>My Portfolio</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="theme-toggle">Toggle Theme</button></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+    <section id="home">
+      
+    
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>NIT Jalandhar graduate with a B.Tech in Industrial & Production Engineering. Experienced SDE at Trianz, contributing to AWS-to-AWS migrations , Backend Projects for GEHC clients and developing Python automation scripts. Proficient in Python, MySQL, Flask, Django, and Ansible, focusing on backend development and DevOps.</p>
+      <img src="assets/images/company_logo.png" alt="Company Logo" class="logo">
+
+      <div class="contact-info">
+      <p><strong>📍 Address:</strong> Kapurthala, Punjab, India</p>
+      <p><strong>📧 Email:</strong> <a href="mailto:mayankkvno1@gmail.com">mayankkvno1@gmail.com</a></p>
+      <p><strong>📞 Phone:</strong> +91-8847068316</p>
+      <p><strong>🔗 LinkedIn:</strong> <a href="https://linkedin.com/in/mayank-pathak-906909313" target="_blank">mayank-pathak</a></p>
+      <p><strong>💻 GitHub:</strong> <a href="https://github.com/Mayank5401" target="_blank">Mayank5401</a></p>
+    </div>
+
+    
+    </section>
+
+        <section id="skills">
+      <h2>Skills </h2>
+
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>Languages</h3>
+          <ul>
+            <li>Python</li>
+            <li>C/C++</li>
+            <li>SQL</li>
+            <li>YAML</li>
+          </ul>
+        </div>
+
+        <div class="skill-category">
+          <h3>Frameworks & Libraries</h3>
+          <ul>
+            <li>Django, Flask, FastAPI</li>
+            <li>Angular, HTML, CSS, JavaScript</li>
+            <li>Pytest, Unit Testing</li>
+            <li>Asyncio, ORM</li>
+          </ul>
+        </div>
+
+        <div class="skill-category">
+          <h3>DevOps & Tools</h3>
+          <ul>
+            <li>Linux, Docker, Git, CI/CD</li>
+            <li>AWS (Lambda), Ansible</li>
+            <li>PostgreSQL, MySQL, MongoDB</li>
+          </ul>
+        </div>
+
+        <div class="skill-category">
+          <h3>Concepts</h3>
+          <ul>
+            <li>Data Structures & Algorithms</li>
+            <li>OOPs, SOLID Principles</li>
+            <li>OS and DBMS</li>
+            <li>AI (Basics)</li>
+          </ul>
+        </div>
+      <div class ="experience-row">
+        <div class="experience-1">
+          <h3>Experience (Full-Time) </h3>
+          <ul>
+            <li><strong>Trianz (SDE-1)</strong>, Aug 2023 – Apr 2024</li>
+            <li>Python Backend & DevOps (Linux, AWS, Ansible)</li>
+            <li>Built post-migration automation with AWS Lambda</li>
+            <li>Testing Flask apps using Pytest</li>
+            <li>Automated migration pipelines (Ansible)</li>
+            <li>Executed shell scripts and Linux commands to support continuous delivery pipelines. </li>
+            
+          </ul>
+        </div>
+
+        <div class="experience-2">
+          <h3> Trianz (SDE-Intern) , Feb'2023 - June'2023 </h3>
+          <ul>
+            <li> Participated in backend automation and infrastructure setup using Ansible and Bash scripting.</li>
+            <li> Gained hands-on experience with cloud services & DevOps pipelines via Trianz e-Learning platform</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <!-- Projects will be listed here -->
+      <div class="project-card">
+        <img src="assets/images/ecommerce_img.webp" alt="Expense Tracker Screenshot">
+        <h3>ShopSphere</h3>
+        <p>	E-Commerce web application built with Django, designed for a smooth shopping experience with essential features like product browsing, cart management, checkout, order tracking, & customer reviews.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+        <a href="https://github.com/Mayank5401/E-Commerce-App/" target="_blank">View Code</a>
+      </div>
+       <div class="project-card">
+          <img src="assets/images/image_edit.jpg" alt="Image Editor Screenshot">
+          <h3>EditPro</h3>
+          <p>GUI-based image editing application built using Python, Tkinter having various image manipulation features such as cropping, rotating, flipping, brightness and contrast adjustments, grayscale conversion, adding text, and zooming.</p>
+          <p><strong>Tech:</strong> Python, Tkinter, Pillow</p>
+          <a href="https://github.com/Mayank5401/EditPro-Image-Editor-" target="_blank">View Code</a>
+        </div>
+
+        <div class="project-card">
+          <img src="assets/images/atm_logo.jpg" alt="ATM App Screenshot">
+          <h3>ATM App</h3>
+          <p>A user-friendly ATM system built using Python (Tkinter GUI) and MySQL database. It allows users to securely manage accounts, perform transactions, view analytics, and customize settings..</p>
+          <p><strong>Tech:</strong> Python (Tkinter GUI) and MySQL</p>
+          <a href="https://github.com/Mayank5401/Brainwave_Matrix_Intern" target="_blank">View Code</a>
+        </div>
+      </div>
+    </section>
+    
+    <a href="assets/MP_NITJ_25 (2).pdf" download class="btn-resume">
+    📄 Download Resume
+    </a>
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="linkedIn" placeholder="LinkedIn" >
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <div class="social-icons">
+  <a href="https://github.com/yourusername" target="_blank">
+    <img src="assets/images/github.png" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/yourprofile" target="_blank">
+    <img src="assets/images/Linkedin.png" alt="LinkedIn" />
+  </a>
+  </div>
+
+
+  <footer>
+    <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
